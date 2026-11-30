@@ -1,0 +1,15 @@
+Annour Délices - application web installable (version maquette)
+
+Contenu : index.html (l'application), manifest.webmanifest (nom, icône, couleurs),
+sw.js (fonctionnement hors connexion), icons/, img/ (vos photos), fonts/ (polices).
+
+Mise en ligne : déposer TOUT le dossier tel quel sur un hébergement en HTTPS
+(GitHub Pages, Netlify, ou l'hébergement de votre nom de domaine).
+L'installation sur téléphone ne marche qu'à une adresse en https://.
+
+Installation sur Android : ouvrir l'adresse dans Chrome, puis le bouton
+« Installer l'application » (ou menu ⋮ > Installer l'application).
+Sur iPhone : Safari > Partager > Sur l'écran d'accueil.
+
+Attention : c'est encore la maquette. Les commandes, paiements et comptes
+ne sont pas réellement enregistrés tant que le serveur n'est pas construit.
